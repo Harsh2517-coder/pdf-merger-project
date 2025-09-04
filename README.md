@@ -1,18 +1,18 @@
 PDF Pro Merger
-PDF Pro is a simple, fast, and secure web application for merging multiple PDF files into a single document. Built with a Python Flask backend and a modern JavaScript frontend, it's designed for ease of use and can be easily deployed to cloud platforms like Render.
+PDF Pro is a simple, fast, and secure web application for merging multiple PDF files into a single document. Built with a Python Flask backend and a modern JavaScript frontend, it's designed for ease of use and high performance.
 
-✨ Features
-Intuitive Interface: Drag and drop your files or browse your computer.
+✨ Key Features
+Intuitive Drag & Drop Interface: Easily add files by dragging them onto the screen or browsing your computer.
 
-Merge Multiple Files: Combine up to 10 PDF documents at once.
+Merge Multiple Files: Combine up to 10 PDF documents in a single operation.
 
-File Validation: Each file is checked for size (up to 10MB) to ensure smooth processing.
+Client-Side Validation: Each file is checked for size (up to 10MB) and file count limits before uploading.
 
-Secure Processing: Files are handled in memory on the server and are not stored after processing.
+Secure & Private: Files are processed in memory on the server and are never stored on disk, ensuring your data remains private.
 
-Responsive Design: Works beautifully on desktops, tablets, and mobile devices.
+Fully Responsive: The application works beautifully on desktops, tablets, and mobile devices.
 
-Instant Download: Your merged PDF is ready to download in seconds.
+Instant Download: Your merged PDF is generated and ready to download in seconds.
 
 🚀 Tech Stack
 Backend: Python with Flask
@@ -21,7 +21,7 @@ PDF Processing: PyPDF2 library
 
 Frontend: HTML5, Tailwind CSS, Vanilla JavaScript
 
-WSGI Server for Deployment: Gunicorn
+WSGI Server: Gunicorn (for production environments)
 
 🛠️ Local Development Setup
 Follow these steps to run the PDF Merger on your local machine.
@@ -51,4 +51,6 @@ Run the Flask Application
 
 flask run
 
-The application will be available at http://127.0.0.1:5000.
+The application will then be running and available at http://127.0.0.1:5000.
+
+This project was created to provide a simple yet powerful PDF utility for everyone.
